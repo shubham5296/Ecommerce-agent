@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-server/
+reports/runs/*
+!reports/runs/.gitkeep
+.env
+.DS_Store

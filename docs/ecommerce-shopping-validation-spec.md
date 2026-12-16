@@ -1382,7 +1382,7 @@ Please provide the full storefront URL, including https://."
 
 After receiving the URL, collect the remaining required inputs one at a time.
 
-Begin browser execution only after all required inputs and user confirmations have been obtained.
+Begin browser execution only after all required inputs and user confirmations have been obtained..
 
 ---
 
